@@ -1,0 +1,17 @@
+{
+  "user_name": "User",
+  "assistant_name": "Jarvis",
+  "weather_provider": "wttr",
+  "openweathermap_api_key": "",
+  "default_city": "New York",
+  "smtp_server": "smtp.gmail.com",
+  "smtp_port": 587,
+  "sender_email": "your_test_email@gmail.com",
+  "sender_password": "",
+  "custom_commands": {
+    "who is your creator": "I was created by a talented programmer as part of the Oasis Infobyte internship project.",
+    "what is your purpose": "My purpose is to assist you with tasks like checking the time, performing web searches, giving weather updates, setting reminders, and more.",
+    "tell me a joke": "Why do programmers wear glasses? Because they can't C#!",
+    "open github": "https://github.com"
+  }
+}
